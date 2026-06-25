@@ -14,3 +14,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+
+Sound mixer app allows you to mix sample audios together to make sotthing audios and listen to thm when you are meditation or tryi g to sleep. wishlist whatever you make if you like it and listen to same music again
